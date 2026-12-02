@@ -17,3 +17,9 @@ phát hành.
 
 <!-- Khi chuẩn bị phát hành, thêm mục mới nhất ở đầu phần này với tiêu đề
      `### v<version> — YYYY-MM-DD` và các thay đổi dành cho người dùng. -->
+
+### v0.1.0 — 2026-12-02
+
+- Đăng nhập bằng tài khoản quản trị Company Console để xem sản phẩm, theo dõi tăng trưởng và kiểm tra các sự cố trên điện thoại Android.
+- Mở một quyết định để xem bằng chứng, duyệt hoặc từ chối và ghi lý do xử lý.
+- Đọc bản tin ngày và thông báo trong hộp thư của ứng dụng. Bản này chưa hỗ trợ thông báo đẩy.
