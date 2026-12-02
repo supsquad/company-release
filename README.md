@@ -18,6 +18,11 @@ phát hành.
 <!-- Khi chuẩn bị phát hành, thêm mục mới nhất ở đầu phần này với tiêu đề
      `### v<version> — YYYY-MM-DD` và các thay đổi dành cho người dùng. -->
 
+### v0.1.1 — 2026-12-02
+
+- Sau khi đăng nhập, bạn có thể đóng rồi mở lại ứng dụng trong tối đa 30 ngày mà không phải nhập lại mật khẩu. Ứng dụng lưu phiên trong kho bảo mật của điện thoại.
+- Nếu mất mạng trong lúc gia hạn phiên, ứng dụng sẽ thử lại khi bạn dùng tiếp. Khi chọn **Công cụ → Đăng xuất**, phiên trên điện thoại sẽ được thu hồi.
+
 ### v0.1.0 — 2026-12-02
 
 - Đăng nhập bằng tài khoản quản trị Company Console để xem sản phẩm, theo dõi tăng trưởng và kiểm tra các sự cố trên điện thoại Android.
