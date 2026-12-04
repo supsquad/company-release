@@ -18,6 +18,14 @@ phát hành.
 <!-- Khi chuẩn bị phát hành, thêm mục mới nhất ở đầu phần này với tiêu đề
      `### v<version> — YYYY-MM-DD` và các thay đổi dành cho người dùng. -->
 
+### v0.1.2-beta.1 — 2026-12-04
+
+- Ứng dụng có 4 tab mới: **Hôm nay**, **Việc cần làm**, **Sản phẩm** và **Cài đặt**. Quyết định, sự cố, lịch sử thông báo và các công cụ vận hành nằm trong **Cài đặt**.
+- **Hôm nay** cho biết số việc cần xử lý theo mức P1, P2, P3 và tình trạng của từng sản phẩm.
+- **Việc cần làm** gom sự cố, yêu cầu duyệt và các việc còn dở. Vuốt sang phải để đánh dấu đã xử lý, vuốt sang trái để nhắc lại sau 1 giờ, 08:00 sáng mai hoặc 3 ngày. Mở một việc để xem lý do, duyệt hoặc từ chối, hoặc bỏ qua kèm lý do.
+- Khi bấm vào thông báo nhắc việc, ứng dụng mở thẳng việc đó.
+- Nút **Đăng xuất** chuyển sang tab **Cài đặt**.
+
 ### v0.1.1 — 2026-12-02
 
 - Sau khi đăng nhập, bạn có thể đóng rồi mở lại ứng dụng trong tối đa 30 ngày mà không phải nhập lại mật khẩu. Ứng dụng lưu phiên trong kho bảo mật của điện thoại.
