@@ -1,0 +1,10 @@
+{
+  "version_name": "0.1.1",
+  "version_code": 2,
+  "apk_url": "https://github.com/supsquad/company-release/releases/download/v0.1.1/company-mobile-v0.1.1.apk",
+  "sha256": "b8b6a91788cfbb5658a0d196861b8ba478114ebf22600f84b3c2fede441f4a39",
+  "size": 55561594,
+  "notes": "- Sau khi đăng nhập, bạn có thể đóng rồi mở lại ứng dụng trong tối đa 30 ngày mà không phải nhập lại mật khẩu. Ứng dụng lưu phiên trong kho bảo mật của điện thoại.\n- Nếu mất mạng trong lúc gia hạn phiên, ứng dụng sẽ thử lại khi bạn dùng tiếp. Khi chọn **Công cụ → Đăng xuất**, phiên trên điện thoại sẽ được thu hồi.",
+  "release_url": "https://github.com/supsquad/company-release/releases/tag/v0.1.1",
+  "published_at": "2026-12-02T09:12:40Z"
+}
