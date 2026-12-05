@@ -1,0 +1,10 @@
+{
+  "version_name": "0.1.2-beta.2",
+  "version_code": 4,
+  "apk_url": "https://github.com/supsquad/company-release/releases/download/v0.1.2-beta.2/company-mobile-v0.1.2-beta.2.apk",
+  "sha256": "ba2e7c98e8d5c99fee5c6ffec056cd3e624c8ac13a2e1f6f7c96245cf75ebd40",
+  "size": 56399034,
+  "notes": "- Ứng dụng tự báo khi có bản mới. Bấm **Cập nhật** để tải và cài ngay trong ứng dụng, không cần tải APK từ GitHub nữa. Lần đầu, Android hỏi quyền **Cho phép từ nguồn này** cho Company Console. Bật quyền đó rồi quay lại ứng dụng để cài tiếp.\n- **Cài đặt → Cập nhật ứng dụng** cho biết phiên bản đang dùng và nội dung của bản mới. Bạn có thể kiểm tra cập nhật ngay hoặc bật **Nhận bản thử nghiệm**.\n- Cần cài tay bản này một lần. Từ bản sau, ứng dụng tự cập nhật.",
+  "release_url": "https://github.com/supsquad/company-release/releases/tag/v0.1.2-beta.2",
+  "published_at": "2026-12-05T15:57:38Z"
+}
