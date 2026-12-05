@@ -13,10 +13,28 @@ Trong **Assets**, tải `company-mobile-v<version>.apk`. Để kiểm tra tệp 
 đối chiếu mã SHA-256 của APK với giá trị trong `SHA256SUMS.txt` của cùng bản
 phát hành.
 
+## Cập nhật
+
+Từ bản `v0.1.2-beta.2`, bạn chỉ cần cài APK một lần. Khi có bản mới, ứng
+dụng hiện **Có bản cập nhật**. Bấm **Cập nhật** để tải và cài. Lần đầu, Android
+hỏi quyền **Cho phép từ nguồn này** cho Company Console. Bật quyền đó rồi quay lại
+ứng dụng. Kiểm tra thủ công hoặc chọn nhận bản thử nghiệm ở **Cài đặt → Cập nhật
+ứng dụng**. Bản `v0.1.2-beta.1` trở về trước cần tải và cài tay một lần.
+
+Ứng dụng đọc `android/stable.json` hoặc `android/beta.json` trong repo này để
+biết bản mới nhất. CI của Company Mobile ghi hai file đó sau mỗi lần phát hành,
+không sửa tay.
+
 ## Ghi chú phát hành
 
 <!-- Khi chuẩn bị phát hành, thêm mục mới nhất ở đầu phần này với tiêu đề
      `### v<version> — YYYY-MM-DD` và các thay đổi dành cho người dùng. -->
+
+### v0.1.2-beta.2 — 2026-12-05
+
+- Ứng dụng tự báo khi có bản mới. Bấm **Cập nhật** để tải và cài ngay trong ứng dụng, không cần tải APK từ GitHub nữa. Lần đầu, Android hỏi quyền **Cho phép từ nguồn này** cho Company Console. Bật quyền đó rồi quay lại ứng dụng để cài tiếp.
+- **Cài đặt → Cập nhật ứng dụng** cho biết phiên bản đang dùng và nội dung của bản mới. Bạn có thể kiểm tra cập nhật ngay hoặc bật **Nhận bản thử nghiệm**.
+- Cần cài tay bản này một lần. Từ bản sau, ứng dụng tự cập nhật.
 
 ### v0.1.2-beta.1 — 2026-12-04
 
