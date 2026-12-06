@@ -30,6 +30,13 @@ không sửa tay.
 <!-- Khi chuẩn bị phát hành, thêm mục mới nhất ở đầu phần này với tiêu đề
      `### v<version> — YYYY-MM-DD` và các thay đổi dành cho người dùng. -->
 
+### v0.1.2-beta.3 — 2026-12-06
+
+- Ứng dụng có cùng màu và kiểu giao diện với Company Console trên web: màu tím chủ đạo, thanh tab tối, nhãn trạng thái có màu và màn đăng nhập mới. Biểu tượng ứng dụng cũng đổi sang màu tím.
+- **Hôm nay** hiện mỗi sản phẩm thành một thẻ có dải màu theo tình trạng, kèm điểm AI, số sự cố đang mở và ngày báo cáo gần nhất. Khi mọi điều chỉnh tự động đang tạm dừng, ứng dụng báo ở đầu trang.
+- Danh sách sản phẩm, quyết định và sự cố hiện trạng thái bằng nhãn màu. Việc quá hạn và việc mà luật cố định yêu cầu xử lý ngay hiện trong khung màu đỏ.
+- Khi phóng to chữ, các nút trong thẻ việc tự xuống dòng thay vì bị cắt.
+
 ### v0.1.2-beta.2 — 2026-12-05
 
 - Ứng dụng tự báo khi có bản mới. Bấm **Cập nhật** để tải và cài ngay trong ứng dụng, không cần tải APK từ GitHub nữa. Lần đầu, Android hỏi quyền **Cho phép từ nguồn này** cho Company Console. Bật quyền đó rồi quay lại ứng dụng để cài tiếp.
