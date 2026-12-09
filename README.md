@@ -30,6 +30,11 @@ không sửa tay.
 <!-- Khi chuẩn bị phát hành, thêm mục mới nhất ở đầu phần này với tiêu đề
      `### v<version> — YYYY-MM-DD` và các thay đổi dành cho người dùng. -->
 
+### v0.1.2-beta.5 — 2026-12-09
+
+- Mở **Hạ tầng theo sản phẩm** để xem từng sản phẩm triển khai ở đâu, phụ thuộc vào dịch vụ nào và bên nào đang dùng sản phẩm. Chạm vào một đích để xem các quan hệ và phạm vi ảnh hưởng.
+- Hai công cụ **Marketing RoProxy** và **Cải tiến RoProxy** nằm trong trang sản phẩm RoProxy. Bạn có thể mở hạ tầng từ trang của bất kỳ sản phẩm nào.
+
 ### v0.1.2-beta.4 — 2026-12-09
 
 - Trên màn **Hôm nay**, chạm vào P1, P2 hoặc P3 để mở danh sách việc ở mức ưu tiên đó. Chạm vào thẻ tình trạng để xem chi tiết sản phẩm.
