@@ -30,6 +30,13 @@ không sửa tay.
 <!-- Khi chuẩn bị phát hành, thêm mục mới nhất ở đầu phần này với tiêu đề
      `### v<version> — YYYY-MM-DD` và các thay đổi dành cho người dùng. -->
 
+### v0.1.2-beta.4 — 2026-12-09
+
+- Trên màn **Hôm nay**, chạm vào P1, P2 hoặc P3 để mở danh sách việc ở mức ưu tiên đó. Chạm vào thẻ tình trạng để xem chi tiết sản phẩm.
+- Trong **Cài đặt**, bạn có thể tìm công cụ theo tên hoặc duyệt các nhóm lịch sử, vận hành sản phẩm và hạ tầng.
+- Khi điền biểu mẫu dài, nút lưu hoặc xác nhận luôn nằm ở cuối màn hình, kể cả khi cuộn qua các trường.
+- Màn đăng nhập, thanh điều hướng và nhãn trạng thái dùng cùng phong cách với Company Admin trên web.
+
 ### v0.1.2-beta.3 — 2026-12-06
 
 - Ứng dụng có cùng màu và kiểu giao diện với Company Console trên web: màu tím chủ đạo, thanh tab tối, nhãn trạng thái có màu và màn đăng nhập mới. Biểu tượng ứng dụng cũng đổi sang màu tím.
