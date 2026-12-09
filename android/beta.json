@@ -1,10 +1,10 @@
 {
-  "version_name": "0.1.2-beta.3",
-  "version_code": 5,
-  "apk_url": "https://github.com/supsquad/company-release/releases/download/v0.1.2-beta.3/company-mobile-v0.1.2-beta.3.apk",
-  "sha256": "344792531c1428dd4a6b9ea532cea7792a8af7bac7b969ad145fcceaf7bf99fb",
-  "size": 56448030,
-  "notes": "- Ứng dụng có cùng màu và kiểu giao diện với Company Console trên web: màu tím chủ đạo, thanh tab tối, nhãn trạng thái có màu và màn đăng nhập mới. Biểu tượng ứng dụng cũng đổi sang màu tím.\n- **Hôm nay** hiện mỗi sản phẩm thành một thẻ có dải màu theo tình trạng, kèm điểm AI, số sự cố đang mở và ngày báo cáo gần nhất. Khi mọi điều chỉnh tự động đang tạm dừng, ứng dụng báo ở đầu trang.\n- Danh sách sản phẩm, quyết định và sự cố hiện trạng thái bằng nhãn màu. Việc quá hạn và việc mà luật cố định yêu cầu xử lý ngay hiện trong khung màu đỏ.\n- Khi phóng to chữ, các nút trong thẻ việc tự xuống dòng thay vì bị cắt.",
-  "release_url": "https://github.com/supsquad/company-release/releases/tag/v0.1.2-beta.3",
-  "published_at": "2026-12-06T15:36:16Z"
+  "version_name": "0.1.2-beta.4",
+  "version_code": 6,
+  "apk_url": "https://github.com/supsquad/company-release/releases/download/v0.1.2-beta.4/company-mobile-v0.1.2-beta.4.apk",
+  "sha256": "1751c95cd29ecde5a66fe7d11cc5a2920d116156ce2d4fd92736859d75c4b3c3",
+  "size": 56813544,
+  "notes": "- Trên màn **Hôm nay**, chạm vào P1, P2 hoặc P3 để mở danh sách việc ở mức ưu tiên đó. Chạm vào thẻ tình trạng để xem chi tiết sản phẩm.\n- Trong **Cài đặt**, bạn có thể tìm công cụ theo tên hoặc duyệt các nhóm lịch sử, vận hành sản phẩm và hạ tầng.\n- Khi điền biểu mẫu dài, nút lưu hoặc xác nhận luôn nằm ở cuối màn hình, kể cả khi cuộn qua các trường.\n- Màn đăng nhập, thanh điều hướng và nhãn trạng thái dùng cùng phong cách với Company Admin trên web.",
+  "release_url": "https://github.com/supsquad/company-release/releases/tag/v0.1.2-beta.4",
+  "published_at": "2026-12-09T02:30:53Z"
 }
