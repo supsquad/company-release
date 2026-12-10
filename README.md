@@ -30,6 +30,12 @@ không sửa tay.
 <!-- Khi chuẩn bị phát hành, thêm mục mới nhất ở đầu phần này với tiêu đề
      `### v<version> — YYYY-MM-DD` và các thay đổi dành cho người dùng. -->
 
+### v0.1.2-beta.6 — 2026-12-10
+
+- Trong **Hạ tầng theo sản phẩm**, mở một sản phẩm để xem các thành phần bên trong theo từng nhóm, kèm tình trạng do sản phẩm báo: Hoạt động, Suy giảm, Ngừng hoạt động, Mất tín hiệu hoặc Chưa theo dõi. Thành phần bị một dịch vụ hỏng kéo theo ghi rõ dịch vụ đó. Chạm vào thành phần để xem nó gọi tới đâu.
+- Hộp thông báo nhận cảnh báo **Tài nguyên ngừng hoạt động** khi một máy chủ hay dịch vụ dùng chung ngừng, kèm các sản phẩm bị ảnh hưởng.
+- Trang sản phẩm mở trạng thái kết nối thay cho nút kiểm tra tình trạng. Các công cụ không còn dùng được đã được gỡ: quy tắc tinh chỉnh, trang bản phát hành ổn định, xuất bản nháp Blog và ghi nhận nguồn RoProxy trong Marketing.
+
 ### v0.1.2-beta.5 — 2026-12-09
 
 - Mở **Hạ tầng theo sản phẩm** để xem từng sản phẩm triển khai ở đâu, phụ thuộc vào dịch vụ nào và bên nào đang dùng sản phẩm. Chạm vào một đích để xem các quan hệ và phạm vi ảnh hưởng.
