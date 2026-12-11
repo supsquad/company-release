@@ -30,6 +30,11 @@ không sửa tay.
 <!-- Khi chuẩn bị phát hành, thêm mục mới nhất ở đầu phần này với tiêu đề
      `### v<version> — YYYY-MM-DD` và các thay đổi dành cho người dùng. -->
 
+### v0.1.2-beta.7 — 2026-12-11
+
+- Sản phẩm chạy trên nhiều máy chủ hiện tình trạng theo từng nơi chạy. Trong **Hạ tầng theo sản phẩm**, sản phẩm và thành phần ghi số nơi chạy đang hoạt động, ví dụ "1/2 nơi chạy hoạt động". Mở một thành phần để xem mục **Theo nơi chạy** với tình trạng và thời điểm báo gần nhất của từng máy chủ. Chạm vào một nơi chạy để mở máy chủ đó.
+- Khi chỉ một trong các máy chủ gặp sự cố, thành phần hiện Suy giảm thay vì Ngừng hoạt động.
+
 ### v0.1.2-beta.6 — 2026-12-10
 
 - Trong **Hạ tầng theo sản phẩm**, mở một sản phẩm để xem các thành phần bên trong theo từng nhóm, kèm tình trạng do sản phẩm báo: Hoạt động, Suy giảm, Ngừng hoạt động, Mất tín hiệu hoặc Chưa theo dõi. Thành phần bị một dịch vụ hỏng kéo theo ghi rõ dịch vụ đó. Chạm vào thành phần để xem nó gọi tới đâu.
