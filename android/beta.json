@@ -1,10 +1,10 @@
 {
-  "version_name": "0.1.2-beta.6",
-  "version_code": 8,
-  "apk_url": "https://github.com/supsquad/company-release/releases/download/v0.1.2-beta.6/company-mobile-v0.1.2-beta.6.apk",
-  "sha256": "fb3c29a55f5a27c55acf1c3a91865aa98c804f9254fc6e4b45b8a2cd761e70a1",
+  "version_name": "0.1.2-beta.7",
+  "version_code": 9,
+  "apk_url": "https://github.com/supsquad/company-release/releases/download/v0.1.2-beta.7/company-mobile-v0.1.2-beta.7.apk",
+  "sha256": "75c49e13a8b5fbd4860ac770693834fbbb2c124aa42eb0c3c38225d63ebaec1a",
   "size": 56846360,
-  "notes": "- Trong **Hạ tầng theo sản phẩm**, mở một sản phẩm để xem các thành phần bên trong theo từng nhóm, kèm tình trạng do sản phẩm báo: Hoạt động, Suy giảm, Ngừng hoạt động, Mất tín hiệu hoặc Chưa theo dõi. Thành phần bị một dịch vụ hỏng kéo theo ghi rõ dịch vụ đó. Chạm vào thành phần để xem nó gọi tới đâu.\n- Hộp thông báo nhận cảnh báo **Tài nguyên ngừng hoạt động** khi một máy chủ hay dịch vụ dùng chung ngừng, kèm các sản phẩm bị ảnh hưởng.\n- Trang sản phẩm mở trạng thái kết nối thay cho nút kiểm tra tình trạng. Các công cụ không còn dùng được đã được gỡ: quy tắc tinh chỉnh, trang bản phát hành ổn định, xuất bản nháp Blog và ghi nhận nguồn RoProxy trong Marketing.",
-  "release_url": "https://github.com/supsquad/company-release/releases/tag/v0.1.2-beta.6",
-  "published_at": "2026-12-10T02:42:07Z"
+  "notes": "- Sản phẩm chạy trên nhiều máy chủ hiện tình trạng theo từng nơi chạy. Trong **Hạ tầng theo sản phẩm**, sản phẩm và thành phần ghi số nơi chạy đang hoạt động, ví dụ \"1/2 nơi chạy hoạt động\". Mở một thành phần để xem mục **Theo nơi chạy** với tình trạng và thời điểm báo gần nhất của từng máy chủ. Chạm vào một nơi chạy để mở máy chủ đó.\n- Khi chỉ một trong các máy chủ gặp sự cố, thành phần hiện Suy giảm thay vì Ngừng hoạt động.",
+  "release_url": "https://github.com/supsquad/company-release/releases/tag/v0.1.2-beta.7",
+  "published_at": "2026-12-11T16:28:16Z"
 }
