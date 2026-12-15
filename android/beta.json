@@ -1,10 +1,10 @@
 {
-  "version_name": "0.1.2-beta.7",
-  "version_code": 9,
-  "apk_url": "https://github.com/supsquad/company-release/releases/download/v0.1.2-beta.7/company-mobile-v0.1.2-beta.7.apk",
-  "sha256": "75c49e13a8b5fbd4860ac770693834fbbb2c124aa42eb0c3c38225d63ebaec1a",
+  "version_name": "0.1.2-beta.8",
+  "version_code": 10,
+  "apk_url": "https://github.com/supsquad/company-release/releases/download/v0.1.2-beta.8/company-mobile-v0.1.2-beta.8.apk",
+  "sha256": "8d9ea0bd0794aae2aa520fdf08b4ce8eaf92e3eb6a52377f56c5f48b21eb1c13",
   "size": 56846360,
-  "notes": "- Sản phẩm chạy trên nhiều máy chủ hiện tình trạng theo từng nơi chạy. Trong **Hạ tầng theo sản phẩm**, sản phẩm và thành phần ghi số nơi chạy đang hoạt động, ví dụ \"1/2 nơi chạy hoạt động\". Mở một thành phần để xem mục **Theo nơi chạy** với tình trạng và thời điểm báo gần nhất của từng máy chủ. Chạm vào một nơi chạy để mở máy chủ đó.\n- Khi chỉ một trong các máy chủ gặp sự cố, thành phần hiện Suy giảm thay vì Ngừng hoạt động.",
-  "release_url": "https://github.com/supsquad/company-release/releases/tag/v0.1.2-beta.7",
-  "published_at": "2026-12-11T16:28:16Z"
+  "notes": "- Sản phẩm giờ chỉ có mã, không còn tên riêng. Danh sách sản phẩm, trang sản phẩm, **Phân tích** và **Việc cần xử lý** hiện mã sản phẩm, ví dụ `broma-workspace`.\n- Khi **Thêm sản phẩm**, nhập mã gồm chữ thường, số và dấu gạch ngang, ví dụ `company-app`. Mã không đổi được sau khi tạo.\n- Cần cập nhật lên bản này: từ nay bản trước không mở được danh sách sản phẩm.",
+  "release_url": "https://github.com/supsquad/company-release/releases/tag/v0.1.2-beta.8",
+  "published_at": "2026-12-15T04:31:12Z"
 }
