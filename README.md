@@ -30,6 +30,12 @@ không sửa tay.
 <!-- Khi chuẩn bị phát hành, thêm mục mới nhất ở đầu phần này với tiêu đề
      `### v<version> — YYYY-MM-DD` và các thay đổi dành cho người dùng. -->
 
+### v0.1.2-beta.10 — 2026-12-15
+
+- Sự cố có tên và lời giải thích. Mở một sự cố, hoặc một việc loại sự cố trong **Việc cần xử lý**, để xem mục **Đang gặp sự cố gì**: từng vấn đề kèm mức độ, ảnh hưởng và việc nên làm trước. Sản phẩm chưa khai báo phần giải thích thì sự cố vẫn hiện mã tín hiệu như trước.
+- Ứng dụng dùng tiếng Việt giống Company Console trên web. Màn chi tiết không còn hiện tên trường hay mã tiếng Anh, chẳng hạn lý do xử lý sự cố, trạng thái lần chạy hay nguồn dữ liệu.
+- Một số tên đổi cho khớp bản web: **Tiếp thị RoProxy**, **kịch bản xử lý**, **bản rà soát**, **đề bài**, và chế độ tự động hóa **Tắt**, **Thủ công**, **Theo giờ và thủ công**.
+
 ### v0.1.2-beta.9 — 2026-12-15
 
 - Ứng dụng nhận thông báo đẩy kể cả khi đang đóng, ví dụ khi có việc P1 hoặc khi sản phẩm gặp sự cố. Chạm vào thông báo để mở việc tương ứng.
