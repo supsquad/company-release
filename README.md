@@ -30,6 +30,12 @@ không sửa tay.
 <!-- Khi chuẩn bị phát hành, thêm mục mới nhất ở đầu phần này với tiêu đề
      `### v<version> — YYYY-MM-DD` và các thay đổi dành cho người dùng. -->
 
+### v0.1.2-beta.8 — 2026-12-15
+
+- Sản phẩm giờ chỉ có mã, không còn tên riêng. Danh sách sản phẩm, trang sản phẩm, **Phân tích** và **Việc cần xử lý** hiện mã sản phẩm, ví dụ `broma-workspace`.
+- Khi **Thêm sản phẩm**, nhập mã gồm chữ thường, số và dấu gạch ngang, ví dụ `company-app`. Mã không đổi được sau khi tạo.
+- Cần cập nhật lên bản này: từ nay bản trước không mở được danh sách sản phẩm.
+
 ### v0.1.2-beta.7 — 2026-12-11
 
 - Sản phẩm chạy trên nhiều máy chủ hiện tình trạng theo từng nơi chạy. Trong **Hạ tầng theo sản phẩm**, sản phẩm và thành phần ghi số nơi chạy đang hoạt động, ví dụ "1/2 nơi chạy hoạt động". Mở một thành phần để xem mục **Theo nơi chạy** với tình trạng và thời điểm báo gần nhất của từng máy chủ. Chạm vào một nơi chạy để mở máy chủ đó.
