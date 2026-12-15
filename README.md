@@ -30,6 +30,11 @@ không sửa tay.
 <!-- Khi chuẩn bị phát hành, thêm mục mới nhất ở đầu phần này với tiêu đề
      `### v<version> — YYYY-MM-DD` và các thay đổi dành cho người dùng. -->
 
+### v0.1.2-beta.9 — 2026-12-15
+
+- Ứng dụng nhận thông báo đẩy kể cả khi đang đóng, ví dụ khi có việc P1 hoặc khi sản phẩm gặp sự cố. Chạm vào thông báo để mở việc tương ứng.
+- Sau khi đăng nhập, ứng dụng xin quyền gửi thông báo. Nếu đã từ chối, bật lại trong cài đặt thông báo của điện thoại.
+
 ### v0.1.2-beta.8 — 2026-12-15
 
 - Sản phẩm giờ chỉ có mã, không còn tên riêng. Danh sách sản phẩm, trang sản phẩm, **Phân tích** và **Việc cần xử lý** hiện mã sản phẩm, ví dụ `broma-workspace`.
