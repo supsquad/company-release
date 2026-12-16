@@ -1,10 +1,10 @@
 {
-  "version_name": "0.1.2-beta.11",
-  "version_code": 13,
-  "apk_url": "https://github.com/supsquad/company-release/releases/download/v0.1.2-beta.11/company-mobile-v0.1.2-beta.11.apk",
-  "sha256": "9313427ed66fd2e510ecf98b0c474016f30fc04a010b77ca733730632379d809",
-  "size": 56898848,
-  "notes": "- Trong **Hạ tầng theo sản phẩm**, mở một sản phẩm để xem mục **Dịch vụ bên thứ ba**: các dịch vụ bên ngoài mà sản phẩm dùng, như Resend hay Axiom. Mỗi dịch vụ ghi công dụng (Email, Nhật ký, Thanh toán…), tình trạng và việc sản phẩm dùng dịch vụ đó. Dịch vụ mà sản phẩm vẫn chạy được khi thiếu ghi **Tùy chọn**.\n- Chạm vào một dịch vụ để xem mọi sản phẩm đang dùng nó.\n- Mục này có dữ liệu khi sản phẩm khai báo dịch vụ trong manifest. Dịch vụ bên ngoài khai báo theo cách cũ cũng hiện ở đây.",
-  "release_url": "https://github.com/supsquad/company-release/releases/tag/v0.1.2-beta.11",
-  "published_at": "2026-12-16T04:11:12Z"
+  "version_name": "0.1.2-beta.12",
+  "version_code": 14,
+  "apk_url": "https://github.com/supsquad/company-release/releases/download/v0.1.2-beta.12/company-mobile-v0.1.2-beta.12.apk",
+  "sha256": "bda05849366b9c8a33a8f52cf2b03e90d0ced06ed0894389b936fffc3bf43720",
+  "size": 56783468,
+  "notes": "- Trong **Kế hoạch tuần**, bản rà soát mới tập trung vào chỉ số, sự cố vận hành, tự động hóa, phụ thuộc và chi phí LLM. Khi bạn duyệt một mục, ứng dụng ghi nhận trạng thái **Đã duyệt**.\n- Đã gỡ **Tiếp thị RoProxy** và **Cải tiến RoProxy** khỏi trang sản phẩm. Bạn vẫn có thể xem tình trạng, sự cố, tăng trưởng và hạ tầng của RoProxy.\n- Đã gỡ công cụ khôi phục số liệu xuất bản Blog khỏi **Tự động hóa**. Mỗi sản phẩm tự quản lý nội dung của mình.",
+  "release_url": "https://github.com/supsquad/company-release/releases/tag/v0.1.2-beta.12",
+  "published_at": "2026-12-16T07:22:49Z"
 }
