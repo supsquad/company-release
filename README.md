@@ -30,6 +30,12 @@ không sửa tay.
 <!-- Khi chuẩn bị phát hành, thêm mục mới nhất ở đầu phần này với tiêu đề
      `### v<version> — YYYY-MM-DD` và các thay đổi dành cho người dùng. -->
 
+### v0.1.2-beta.13 — 2026-12-16
+
+- **Tăng trưởng** chỉ hiện số liệu mà từng sản phẩm tự báo cáo mỗi ngày, kèm đánh giá AI. Company không còn tự tính chỉ số nào cho sản phẩm, nên đã gỡ **Định nghĩa chỉ số**, chi phí LLM ước tính, bản tin trong ngày và hai nút **Tính lại số liệu**, **Tạo bản tin**.
+- Bản rà soát mới trong **Kế hoạch tuần** gồm sự cố vận hành, tự động hóa và phụ thuộc. Tự động hóa chỉ xuất hiện với sản phẩm có kịch bản xử lý. Kế hoạch không còn đề nghị bổ sung chỉ số hay đối chiếu chi phí LLM.
+- Sản phẩm muốn theo dõi một khoản chi phí, chẳng hạn chi phí LLM, tự khai chỉ số đó trong manifest và gửi trong báo cáo ngày.
+
 ### v0.1.2-beta.12 — 2026-12-16
 
 - Trong **Kế hoạch tuần**, bản rà soát mới tập trung vào chỉ số, sự cố vận hành, tự động hóa, phụ thuộc và chi phí LLM. Khi bạn duyệt một mục, ứng dụng ghi nhận trạng thái **Đã duyệt**.
