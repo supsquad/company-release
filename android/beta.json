@@ -1,10 +1,10 @@
 {
-  "version_name": "0.1.2-beta.12",
-  "version_code": 14,
-  "apk_url": "https://github.com/supsquad/company-release/releases/download/v0.1.2-beta.12/company-mobile-v0.1.2-beta.12.apk",
-  "sha256": "bda05849366b9c8a33a8f52cf2b03e90d0ced06ed0894389b936fffc3bf43720",
-  "size": 56783468,
-  "notes": "- Trong **Kế hoạch tuần**, bản rà soát mới tập trung vào chỉ số, sự cố vận hành, tự động hóa, phụ thuộc và chi phí LLM. Khi bạn duyệt một mục, ứng dụng ghi nhận trạng thái **Đã duyệt**.\n- Đã gỡ **Tiếp thị RoProxy** và **Cải tiến RoProxy** khỏi trang sản phẩm. Bạn vẫn có thể xem tình trạng, sự cố, tăng trưởng và hạ tầng của RoProxy.\n- Đã gỡ công cụ khôi phục số liệu xuất bản Blog khỏi **Tự động hóa**. Mỗi sản phẩm tự quản lý nội dung của mình.",
-  "release_url": "https://github.com/supsquad/company-release/releases/tag/v0.1.2-beta.12",
-  "published_at": "2026-12-16T07:22:49Z"
+  "version_name": "0.1.2-beta.13",
+  "version_code": 15,
+  "apk_url": "https://github.com/supsquad/company-release/releases/download/v0.1.2-beta.13/company-mobile-v0.1.2-beta.13.apk",
+  "sha256": "163556a7cb6fff7cbf6e0a207760ec36110e14a4ec863ea23c00a1d7e86e3eb1",
+  "size": 56635772,
+  "notes": "- **Tăng trưởng** chỉ hiện số liệu mà từng sản phẩm tự báo cáo mỗi ngày, kèm đánh giá AI. Company không còn tự tính chỉ số nào cho sản phẩm, nên đã gỡ **Định nghĩa chỉ số**, chi phí LLM ước tính, bản tin trong ngày và hai nút **Tính lại số liệu**, **Tạo bản tin**.\n- Bản rà soát mới trong **Kế hoạch tuần** gồm sự cố vận hành, tự động hóa và phụ thuộc. Tự động hóa chỉ xuất hiện với sản phẩm có kịch bản xử lý. Kế hoạch không còn đề nghị bổ sung chỉ số hay đối chiếu chi phí LLM.\n- Sản phẩm muốn theo dõi một khoản chi phí, chẳng hạn chi phí LLM, tự khai chỉ số đó trong manifest và gửi trong báo cáo ngày.",
+  "release_url": "https://github.com/supsquad/company-release/releases/tag/v0.1.2-beta.13",
+  "published_at": "2026-12-16T09:59:42Z"
 }
