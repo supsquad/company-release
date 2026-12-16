@@ -30,6 +30,12 @@ không sửa tay.
 <!-- Khi chuẩn bị phát hành, thêm mục mới nhất ở đầu phần này với tiêu đề
      `### v<version> — YYYY-MM-DD` và các thay đổi dành cho người dùng. -->
 
+### v0.1.2-beta.11 — 2026-12-16
+
+- Trong **Hạ tầng theo sản phẩm**, mở một sản phẩm để xem mục **Dịch vụ bên thứ ba**: các dịch vụ bên ngoài mà sản phẩm dùng, như Resend hay Axiom. Mỗi dịch vụ ghi công dụng (Email, Nhật ký, Thanh toán…), tình trạng và việc sản phẩm dùng dịch vụ đó. Dịch vụ mà sản phẩm vẫn chạy được khi thiếu ghi **Tùy chọn**.
+- Chạm vào một dịch vụ để xem mọi sản phẩm đang dùng nó.
+- Mục này có dữ liệu khi sản phẩm khai báo dịch vụ trong manifest. Dịch vụ bên ngoài khai báo theo cách cũ cũng hiện ở đây.
+
 ### v0.1.2-beta.10 — 2026-12-15
 
 - Sự cố có tên và lời giải thích. Mở một sự cố, hoặc một việc loại sự cố trong **Việc cần xử lý**, để xem mục **Đang gặp sự cố gì**: từng vấn đề kèm mức độ, ảnh hưởng và việc nên làm trước. Sản phẩm chưa khai báo phần giải thích thì sự cố vẫn hiện mã tín hiệu như trước.
