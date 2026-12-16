@@ -30,6 +30,12 @@ không sửa tay.
 <!-- Khi chuẩn bị phát hành, thêm mục mới nhất ở đầu phần này với tiêu đề
      `### v<version> — YYYY-MM-DD` và các thay đổi dành cho người dùng. -->
 
+### v0.1.2-beta.12 — 2026-12-16
+
+- Trong **Kế hoạch tuần**, bản rà soát mới tập trung vào chỉ số, sự cố vận hành, tự động hóa, phụ thuộc và chi phí LLM. Khi bạn duyệt một mục, ứng dụng ghi nhận trạng thái **Đã duyệt**.
+- Đã gỡ **Tiếp thị RoProxy** và **Cải tiến RoProxy** khỏi trang sản phẩm. Bạn vẫn có thể xem tình trạng, sự cố, tăng trưởng và hạ tầng của RoProxy.
+- Đã gỡ công cụ khôi phục số liệu xuất bản Blog khỏi **Tự động hóa**. Mỗi sản phẩm tự quản lý nội dung của mình.
+
 ### v0.1.2-beta.11 — 2026-12-16
 
 - Trong **Hạ tầng theo sản phẩm**, mở một sản phẩm để xem mục **Dịch vụ bên thứ ba**: các dịch vụ bên ngoài mà sản phẩm dùng, như Resend hay Axiom. Mỗi dịch vụ ghi công dụng (Email, Nhật ký, Thanh toán…), tình trạng và việc sản phẩm dùng dịch vụ đó. Dịch vụ mà sản phẩm vẫn chạy được khi thiếu ghi **Tùy chọn**.
