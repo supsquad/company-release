@@ -1,10 +1,10 @@
 {
-  "version_name": "0.1.2-beta.10",
-  "version_code": 12,
-  "apk_url": "https://github.com/supsquad/company-release/releases/download/v0.1.2-beta.10/company-mobile-v0.1.2-beta.10.apk",
-  "sha256": "1f68e45e969f6b3f0da6df134a1abf58f72b0c53a2b57a42e0910c5d17f4cfc1",
+  "version_name": "0.1.2-beta.11",
+  "version_code": 13,
+  "apk_url": "https://github.com/supsquad/company-release/releases/download/v0.1.2-beta.11/company-mobile-v0.1.2-beta.11.apk",
+  "sha256": "9313427ed66fd2e510ecf98b0c474016f30fc04a010b77ca733730632379d809",
   "size": 56898848,
-  "notes": "- Sự cố có tên và lời giải thích. Mở một sự cố, hoặc một việc loại sự cố trong **Việc cần xử lý**, để xem mục **Đang gặp sự cố gì**: từng vấn đề kèm mức độ, ảnh hưởng và việc nên làm trước. Sản phẩm chưa khai báo phần giải thích thì sự cố vẫn hiện mã tín hiệu như trước.\n- Ứng dụng dùng tiếng Việt giống Company Console trên web. Màn chi tiết không còn hiện tên trường hay mã tiếng Anh, chẳng hạn lý do xử lý sự cố, trạng thái lần chạy hay nguồn dữ liệu.\n- Một số tên đổi cho khớp bản web: **Tiếp thị RoProxy**, **kịch bản xử lý**, **bản rà soát**, **đề bài**, và chế độ tự động hóa **Tắt**, **Thủ công**, **Theo giờ và thủ công**.",
-  "release_url": "https://github.com/supsquad/company-release/releases/tag/v0.1.2-beta.10",
-  "published_at": "2026-12-15T13:08:54Z"
+  "notes": "- Trong **Hạ tầng theo sản phẩm**, mở một sản phẩm để xem mục **Dịch vụ bên thứ ba**: các dịch vụ bên ngoài mà sản phẩm dùng, như Resend hay Axiom. Mỗi dịch vụ ghi công dụng (Email, Nhật ký, Thanh toán…), tình trạng và việc sản phẩm dùng dịch vụ đó. Dịch vụ mà sản phẩm vẫn chạy được khi thiếu ghi **Tùy chọn**.\n- Chạm vào một dịch vụ để xem mọi sản phẩm đang dùng nó.\n- Mục này có dữ liệu khi sản phẩm khai báo dịch vụ trong manifest. Dịch vụ bên ngoài khai báo theo cách cũ cũng hiện ở đây.",
+  "release_url": "https://github.com/supsquad/company-release/releases/tag/v0.1.2-beta.11",
+  "published_at": "2026-12-16T04:11:12Z"
 }
