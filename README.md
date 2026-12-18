@@ -30,6 +30,12 @@ không sửa tay.
 <!-- Khi chuẩn bị phát hành, thêm mục mới nhất ở đầu phần này với tiêu đề
      `### v<version> — YYYY-MM-DD` và các thay đổi dành cho người dùng. -->
 
+### v0.1.2-beta.14 — 2026-12-18
+
+- Giao diện mới, cùng kiểu với Company Console: nền xám nhạt, thẻ trắng viền mảnh, chữ Inter, giữ màu tím của Company. Nút, nhãn trạng thái, bộ lọc và danh sách trông giống nhau trên mọi màn hình.
+- **Bản tin ngày** trên **Hôm nay**, và khi mở bản tin từ thông báo, chia thành từng mục có tiêu đề thay cho một khối chữ. Đầu bản tin có nhãn **Ổn**, **Có cảnh báo** hoặc **Có sự cố**; mỗi việc có nhãn P1, P2, P3 và nhận xét AI nằm trên một dòng riêng.
+- Đã gỡ **Tự động hóa**. Company không còn chạy kịch bản xử lý cho sản phẩm, nên mọi sự cố đều chuyển cho người vận hành. Sự cố mất khả dụng tự đóng khi sản phẩm báo hoạt động bình thường liên tục 30 phút. Trạng thái **Đang giảm thiểu** không còn.
+
 ### v0.1.2-beta.13 — 2026-12-16
 
 - **Tăng trưởng** chỉ hiện số liệu mà từng sản phẩm tự báo cáo mỗi ngày, kèm đánh giá AI. Company không còn tự tính chỉ số nào cho sản phẩm, nên đã gỡ **Định nghĩa chỉ số**, chi phí LLM ước tính, bản tin trong ngày và hai nút **Tính lại số liệu**, **Tạo bản tin**.
