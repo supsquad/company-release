@@ -1,10 +1,10 @@
 {
-  "version_name": "0.1.2-beta.13",
-  "version_code": 15,
-  "apk_url": "https://github.com/supsquad/company-release/releases/download/v0.1.2-beta.13/company-mobile-v0.1.2-beta.13.apk",
-  "sha256": "163556a7cb6fff7cbf6e0a207760ec36110e14a4ec863ea23c00a1d7e86e3eb1",
-  "size": 56635772,
-  "notes": "- **Tăng trưởng** chỉ hiện số liệu mà từng sản phẩm tự báo cáo mỗi ngày, kèm đánh giá AI. Company không còn tự tính chỉ số nào cho sản phẩm, nên đã gỡ **Định nghĩa chỉ số**, chi phí LLM ước tính, bản tin trong ngày và hai nút **Tính lại số liệu**, **Tạo bản tin**.\n- Bản rà soát mới trong **Kế hoạch tuần** gồm sự cố vận hành, tự động hóa và phụ thuộc. Tự động hóa chỉ xuất hiện với sản phẩm có kịch bản xử lý. Kế hoạch không còn đề nghị bổ sung chỉ số hay đối chiếu chi phí LLM.\n- Sản phẩm muốn theo dõi một khoản chi phí, chẳng hạn chi phí LLM, tự khai chỉ số đó trong manifest và gửi trong báo cáo ngày.",
-  "release_url": "https://github.com/supsquad/company-release/releases/tag/v0.1.2-beta.13",
-  "published_at": "2026-12-16T09:59:42Z"
+  "version_name": "0.1.2-beta.14",
+  "version_code": 16,
+  "apk_url": "https://github.com/supsquad/company-release/releases/download/v0.1.2-beta.14/company-mobile-v0.1.2-beta.14.apk",
+  "sha256": "dc2f2f793dcde49e5634408eb822e596d02e997e47c1a1de48fc7317ed6fcb9b",
+  "size": 61696425,
+  "notes": "- Giao diện mới, cùng kiểu với Company Console: nền xám nhạt, thẻ trắng viền mảnh, chữ Inter, giữ màu tím của Company. Nút, nhãn trạng thái, bộ lọc và danh sách trông giống nhau trên mọi màn hình.\n- **Bản tin ngày** trên **Hôm nay**, và khi mở bản tin từ thông báo, chia thành từng mục có tiêu đề thay cho một khối chữ. Đầu bản tin có nhãn **Ổn**, **Có cảnh báo** hoặc **Có sự cố**; mỗi việc có nhãn P1, P2, P3 và nhận xét AI nằm trên một dòng riêng.\n- Đã gỡ **Tự động hóa**. Company không còn chạy kịch bản xử lý cho sản phẩm, nên mọi sự cố đều chuyển cho người vận hành. Sự cố mất khả dụng tự đóng khi sản phẩm báo hoạt động bình thường liên tục 30 phút. Trạng thái **Đang giảm thiểu** không còn.",
+  "release_url": "https://github.com/supsquad/company-release/releases/tag/v0.1.2-beta.14",
+  "published_at": "2026-12-18T09:17:19Z"
 }
