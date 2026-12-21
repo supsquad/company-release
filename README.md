@@ -30,6 +30,12 @@ không sửa tay.
 <!-- Khi chuẩn bị phát hành, thêm mục mới nhất ở đầu phần này với tiêu đề
      `### v<version> — YYYY-MM-DD` và các thay đổi dành cho người dùng. -->
 
+### v0.1.2-beta.15 — 2026-12-21
+
+- Logo mới của Company: chữ C kèm một chấm tín hiệu, màu trắng trên nền tím. Logo giống hệt trên Company Console, trong app và ở icon trên màn hình chính.
+- Trên Android, icon app không còn bị thu nhỏ vào vòng tròn trắng và đổi màu theo chủ đề của máy từ Android 13. Thông báo đẩy hiện logo Company thay cho ô vuông trắng.
+- Có giao diện tối. Chọn **Theo hệ thống**, **Sáng** hoặc **Tối** ở **Cài đặt → Giao diện**. Mặc định app theo cài đặt sáng tối của máy.
+
 ### v0.1.2-beta.14 — 2026-12-18
 
 - Giao diện mới, cùng kiểu với Company Console: nền xám nhạt, thẻ trắng viền mảnh, chữ Inter, giữ màu tím của Company. Nút, nhãn trạng thái, bộ lọc và danh sách trông giống nhau trên mọi màn hình.
