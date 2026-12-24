@@ -30,6 +30,13 @@ không sửa tay.
 <!-- Khi chuẩn bị phát hành, thêm mục mới nhất ở đầu phần này với tiêu đề
      `### v<version> — YYYY-MM-DD` và các thay đổi dành cho người dùng. -->
 
+### v0.1.2-beta.16 — 2026-12-24
+
+- **Bản tin ngày** có giao diện mới. Đầu bản tin là một câu kết luận về điều đáng chú ý nhất trong ngày, kèm nhận xét của AI và đường dẫn mở đúng sản phẩm hoặc sự cố.
+- **Tăng trưởng** trong bản tin gọn lại thành một bảng: mỗi sản phẩm một dòng với một chỉ số chính, đường 7 ngày, số hôm qua và phần trăm thay đổi. Màu xanh là thay đổi tốt, màu đỏ là thay đổi xấu. Sản phẩm cần xem nằm trên cùng, sản phẩm thiếu báo cáo ghi **Chưa gửi**.
+- **Hôm nay** chỉ hiện kết luận và bảng tăng trưởng. Mở bản tin từ thông báo để xem thêm số việc cần làm, sự cố mở, quyết định chờ duyệt và các sự cố trong 24 giờ qua.
+- Giao diện mới áp dụng từ bản tin kế tiếp. Các bản tin đã gửi trước đó vẫn hiện dạng chữ.
+
 ### v0.1.2-beta.15 — 2026-12-21
 
 - Logo mới của Company: chữ C kèm một chấm tín hiệu, màu trắng trên nền tím. Logo giống hệt trên Company Console, trong app và ở icon trên màn hình chính.
