@@ -1,10 +1,10 @@
 {
-  "version_name": "0.1.2-beta.15",
-  "version_code": 17,
-  "apk_url": "https://github.com/supsquad/company-release/releases/download/v0.1.2-beta.15/company-mobile-v0.1.2-beta.15.apk",
-  "sha256": "6e39907049745eb3323db25368e0f40f27e10b3cc6df8962edbf978e4949a793",
-  "size": 61933033,
-  "notes": "- Logo mới của Company: chữ C kèm một chấm tín hiệu, màu trắng trên nền tím. Logo giống hệt trên Company Console, trong app và ở icon trên màn hình chính.\n- Trên Android, icon app không còn bị thu nhỏ vào vòng tròn trắng và đổi màu theo chủ đề của máy từ Android 13. Thông báo đẩy hiện logo Company thay cho ô vuông trắng.\n- Có giao diện tối. Chọn **Theo hệ thống**, **Sáng** hoặc **Tối** ở **Cài đặt → Giao diện**. Mặc định app theo cài đặt sáng tối của máy.",
-  "release_url": "https://github.com/supsquad/company-release/releases/tag/v0.1.2-beta.15",
-  "published_at": "2026-12-21T04:32:04Z"
+  "version_name": "0.1.2-beta.16",
+  "version_code": 18,
+  "apk_url": "https://github.com/supsquad/company-release/releases/download/v0.1.2-beta.16/company-mobile-v0.1.2-beta.16.apk",
+  "sha256": "6ed44d4b2837346e91b0966fce19ca8d67789bedbdbe2282ddd79b343e6d6d20",
+  "size": 62064101,
+  "notes": "- **Bản tin ngày** có giao diện mới. Đầu bản tin là một câu kết luận về điều đáng chú ý nhất trong ngày, kèm nhận xét của AI và đường dẫn mở đúng sản phẩm hoặc sự cố.\n- **Tăng trưởng** trong bản tin gọn lại thành một bảng: mỗi sản phẩm một dòng với một chỉ số chính, đường 7 ngày, số hôm qua và phần trăm thay đổi. Màu xanh là thay đổi tốt, màu đỏ là thay đổi xấu. Sản phẩm cần xem nằm trên cùng, sản phẩm thiếu báo cáo ghi **Chưa gửi**.\n- **Hôm nay** chỉ hiện kết luận và bảng tăng trưởng. Mở bản tin từ thông báo để xem thêm số việc cần làm, sự cố mở, quyết định chờ duyệt và các sự cố trong 24 giờ qua.\n- Giao diện mới áp dụng từ bản tin kế tiếp. Các bản tin đã gửi trước đó vẫn hiện dạng chữ.",
+  "release_url": "https://github.com/supsquad/company-release/releases/tag/v0.1.2-beta.16",
+  "published_at": "2026-12-24T03:58:13Z"
 }
