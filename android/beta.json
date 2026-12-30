@@ -1,10 +1,10 @@
 {
-  "version_name": "0.1.2-beta.16",
-  "version_code": 18,
-  "apk_url": "https://github.com/supsquad/company-release/releases/download/v0.1.2-beta.16/company-mobile-v0.1.2-beta.16.apk",
-  "sha256": "6ed44d4b2837346e91b0966fce19ca8d67789bedbdbe2282ddd79b343e6d6d20",
-  "size": 62064101,
-  "notes": "- **Bản tin ngày** có giao diện mới. Đầu bản tin là một câu kết luận về điều đáng chú ý nhất trong ngày, kèm nhận xét của AI và đường dẫn mở đúng sản phẩm hoặc sự cố.\n- **Tăng trưởng** trong bản tin gọn lại thành một bảng: mỗi sản phẩm một dòng với một chỉ số chính, đường 7 ngày, số hôm qua và phần trăm thay đổi. Màu xanh là thay đổi tốt, màu đỏ là thay đổi xấu. Sản phẩm cần xem nằm trên cùng, sản phẩm thiếu báo cáo ghi **Chưa gửi**.\n- **Hôm nay** chỉ hiện kết luận và bảng tăng trưởng. Mở bản tin từ thông báo để xem thêm số việc cần làm, sự cố mở, quyết định chờ duyệt và các sự cố trong 24 giờ qua.\n- Giao diện mới áp dụng từ bản tin kế tiếp. Các bản tin đã gửi trước đó vẫn hiện dạng chữ.",
-  "release_url": "https://github.com/supsquad/company-release/releases/tag/v0.1.2-beta.16",
-  "published_at": "2026-12-24T03:58:13Z"
+  "version_name": "0.1.2-beta.17",
+  "version_code": 19,
+  "apk_url": "https://github.com/supsquad/company-release/releases/download/v0.1.2-beta.17/company-mobile-v0.1.2-beta.17.apk",
+  "sha256": "17a2ef4e886ef595ff4dc6ec692024cf3de4da49d0345c28ea5bd73101995e6b",
+  "size": 61534400,
+  "notes": "- App gọn lại, chỉ giữ những phần đang dùng: **Hôm nay**, **Việc cần làm**, **Sản phẩm**, **Sự cố**, **Tăng trưởng**, **Hạ tầng theo sản phẩm** và **Lịch sử thông báo**. Company Console trên web có cùng các màn hình này.\n- Đã gỡ **Quyết định**, **Kế hoạch tuần**, đánh giá và nhận xét của AI, chi phí LLM, danh mục **Repo** và **Tài nguyên**. Sơ đồ hạ tầng chỉ dựa trên manifest do sản phẩm gửi.\n- Trong **Việc cần làm**, đã gỡ hoãn việc và chấm phân loại của AI. Vuốt phải để đánh dấu đã xử lý như trước. Việc loại sự cố có đường dẫn **Xem sự cố** để mở thẳng sự cố đó.\n- Cần cập nhật lên bản này: máy chủ sắp bỏ dữ liệu của các phần đã gỡ, nên vài màn hình ở bản trước sẽ báo lỗi.",
+  "release_url": "https://github.com/supsquad/company-release/releases/tag/v0.1.2-beta.17",
+  "published_at": "2026-12-30T07:18:25Z"
 }
