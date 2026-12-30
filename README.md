@@ -1,7 +1,7 @@
 # Company Mobile cho Android
 
-Company Mobile giúp quản trị viên theo dõi sản phẩm, đọc thông báo và duyệt
-quyết định bằng tài khoản Company Console.
+Company Mobile giúp quản trị viên theo dõi sản phẩm, xử lý việc và sự cố, đọc
+thông báo bằng tài khoản Company Console.
 
 ## Tải APK
 
@@ -29,6 +29,13 @@ không sửa tay.
 
 <!-- Khi chuẩn bị phát hành, thêm mục mới nhất ở đầu phần này với tiêu đề
      `### v<version> — YYYY-MM-DD` và các thay đổi dành cho người dùng. -->
+
+### v0.1.2-beta.17 — 2026-12-30
+
+- App gọn lại, chỉ giữ những phần đang dùng: **Hôm nay**, **Việc cần làm**, **Sản phẩm**, **Sự cố**, **Tăng trưởng**, **Hạ tầng theo sản phẩm** và **Lịch sử thông báo**. Company Console trên web có cùng các màn hình này.
+- Đã gỡ **Quyết định**, **Kế hoạch tuần**, đánh giá và nhận xét của AI, chi phí LLM, danh mục **Repo** và **Tài nguyên**. Sơ đồ hạ tầng chỉ dựa trên manifest do sản phẩm gửi.
+- Trong **Việc cần làm**, đã gỡ hoãn việc và chấm phân loại của AI. Vuốt phải để đánh dấu đã xử lý như trước. Việc loại sự cố có đường dẫn **Xem sự cố** để mở thẳng sự cố đó.
+- Cần cập nhật lên bản này: máy chủ sắp bỏ dữ liệu của các phần đã gỡ, nên vài màn hình ở bản trước sẽ báo lỗi.
 
 ### v0.1.2-beta.16 — 2026-12-24
 
