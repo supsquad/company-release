@@ -30,6 +30,11 @@ không sửa tay.
 <!-- Khi chuẩn bị phát hành, thêm mục mới nhất ở đầu phần này với tiêu đề
      `### v<version> — YYYY-MM-DD` và các thay đổi dành cho người dùng. -->
 
+### v0.1.2-beta.18 — 2026-12-31
+
+- Khi sản phẩm báo rõ vấn đề nằm ở đâu, tên sự cố kèm mã đó, ví dụ **Nguồn proxy ngừng (genrouter)**. Nhờ vậy bạn phân biệt được các sự cố cùng loại đang mở của một sản phẩm.
+- Sản phẩm có thể tự báo đã hồi phục để đóng đúng sự cố của mình. Trong **Chi tiết** của sự cố, **Cách đóng** khi đó ghi **Sản phẩm báo đã hồi phục**.
+
 ### v0.1.2-beta.17 — 2026-12-30
 
 - App gọn lại, chỉ giữ những phần đang dùng: **Hôm nay**, **Việc cần làm**, **Sản phẩm**, **Sự cố**, **Tăng trưởng**, **Hạ tầng theo sản phẩm** và **Lịch sử thông báo**. Company Console trên web có cùng các màn hình này.
