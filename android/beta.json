@@ -1,10 +1,10 @@
 {
-  "version_name": "0.1.2-beta.17",
-  "version_code": 19,
-  "apk_url": "https://github.com/supsquad/company-release/releases/download/v0.1.2-beta.17/company-mobile-v0.1.2-beta.17.apk",
-  "sha256": "17a2ef4e886ef595ff4dc6ec692024cf3de4da49d0345c28ea5bd73101995e6b",
+  "version_name": "0.1.2-beta.18",
+  "version_code": 20,
+  "apk_url": "https://github.com/supsquad/company-release/releases/download/v0.1.2-beta.18/company-mobile-v0.1.2-beta.18.apk",
+  "sha256": "d264ec8572069cc6bcc1ae87b344936eeccfaa6278ba1e3494a5fda69d517829",
   "size": 61534400,
-  "notes": "- App gọn lại, chỉ giữ những phần đang dùng: **Hôm nay**, **Việc cần làm**, **Sản phẩm**, **Sự cố**, **Tăng trưởng**, **Hạ tầng theo sản phẩm** và **Lịch sử thông báo**. Company Console trên web có cùng các màn hình này.\n- Đã gỡ **Quyết định**, **Kế hoạch tuần**, đánh giá và nhận xét của AI, chi phí LLM, danh mục **Repo** và **Tài nguyên**. Sơ đồ hạ tầng chỉ dựa trên manifest do sản phẩm gửi.\n- Trong **Việc cần làm**, đã gỡ hoãn việc và chấm phân loại của AI. Vuốt phải để đánh dấu đã xử lý như trước. Việc loại sự cố có đường dẫn **Xem sự cố** để mở thẳng sự cố đó.\n- Cần cập nhật lên bản này: máy chủ sắp bỏ dữ liệu của các phần đã gỡ, nên vài màn hình ở bản trước sẽ báo lỗi.",
-  "release_url": "https://github.com/supsquad/company-release/releases/tag/v0.1.2-beta.17",
-  "published_at": "2026-12-30T07:18:25Z"
+  "notes": "- Khi sản phẩm báo rõ vấn đề nằm ở đâu, tên sự cố kèm mã đó, ví dụ **Nguồn proxy ngừng (genrouter)**. Nhờ vậy bạn phân biệt được các sự cố cùng loại đang mở của một sản phẩm.\n- Sản phẩm có thể tự báo đã hồi phục để đóng đúng sự cố của mình. Trong **Chi tiết** của sự cố, **Cách đóng** khi đó ghi **Sản phẩm báo đã hồi phục**.",
+  "release_url": "https://github.com/supsquad/company-release/releases/tag/v0.1.2-beta.18",
+  "published_at": "2026-12-31T07:58:09Z"
 }
